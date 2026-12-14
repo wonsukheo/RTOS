@@ -12,8 +12,6 @@ A preemptive, priority-based Real-Time Operating System built from scratch in **
 ---
 
 ## Demo Video
-
-<!-- Replace the image and link below once your demo video is uploaded (YouTube or GitHub drag-and-drop MP4/GIF) -->
 [![RTOS Hardware Demo](./documents/thumbnail.png)](https://youtu.be/e0h6HwqzGCA)
 
 > *Watch the full hardware walkthrough on the EK-TM4C123GXL (5 LEDs, 7 pushbuttons, and live UART shell):*
