@@ -18,9 +18,10 @@ A preemptive, priority-based Real-Time Operating System built from scratch in **
 
 > *Watch the full hardware walkthrough on the EK-TM4C123GXL (5 LEDs, 7 pushbuttons, and live UART shell):*
 > - `0:00` – Boot sequence, 10 concurrent threads, and real-time `ps` CPU profiling
-> - `0:30` – Preemptive vs. cooperative scheduling & Priority Inheritance (`pi on/off`, `ipcs`)
-> - `1:10` – Dynamic thread priority change, `kill`/`pkill`, and background restart (`<name> &`)
-> - `1:45` – Triggering a live MPU Fault (`Errant` thread), hardware register dump, and zero-downtime OS recovery
+> - `0:20` – Runtime scheduler switching (`preempt on/off`) with uncooperative thread test
+> - `0:50` – Semaphore signaling (`OneShot`), `pkill`, and background restart (`<name> &`)
+> - `1:15` – Live MPU Fault containment (`Errant`), register dump, and zero-downtime recovery
+> - `1:45` – Mutex Priority Inheritance (`pi off/on`, `ipcs`) & dynamic priority promotion (`PB4`)
 
 ---
 
